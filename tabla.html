@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de Operaciones</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Operaciones Matemáticas</h1>
+
+        <table border="1">
+            <thead>
+                <tr>
+                    <th class="anim-header">OPERACIÓN</th>
+                    <th class="anim-header">DESCRIPCIÓN</th>
+                    <th class="anim-header">BOTONES</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Suma</td>
+                    <td>Suma los 2 números ingresados</td>
+                    <td><button onclick="sumar()">Calcular</button></td>
+                </tr>
+                <tr>
+                    <td>División</td>
+                    <td>Divide el 1er número con el 2do ingresado</td>
+                    <td><button onclick="dividir()">Calcular</button></td>
+                </tr>
+                <tr>
+                    <td>Promedio</td>
+                    <td>Promedia los 2 números ingresados</td>
+                    <td><button onclick="promediar()">Calcular</button></td>
+                </tr>
+                <tr>
+                    <td>Resta</td>
+                    <td>Resta los 2 números ingresados</td>
+                    <td><button onclick="restar()">Calcular</button></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="botones">
+            <button class="boton" onclick="location.href='index.html'">Volver a Inicio</button>
+            <button class="boton" onclick="location.href='galeria.html'">Ir a Galería</button>
+        </div>
+    </div>
+</body>
+</html>

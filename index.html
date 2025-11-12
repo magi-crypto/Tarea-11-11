@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página Principal</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script defer src="script.js"></script>
+</head>
+<body onload="bienvenidaPrincipal()">
+    <div class="contenedor">
+        <h1>Bienvenido a Mi Página Web</h1>
+        <p>En esta página podrás encontrar:</p>
+        <ul>
+            <li>Una galería de imágenes animadas.</li>
+            <li>Una tabla con operaciones matemáticas.</li>
+            <li>Interacciones dinámicas con el usuario.</li>
+        </ul>
+
+        <p id="mensaje-bienvenida"></p>
+
+        <div class="botones">
+            <button class="boton" onclick="location.href='galeria.html'">Ir a Galería</button>
+            <button class="boton" onclick="location.href='tabla.html'">Ir a Tabla</button>
+            <button class="boton" onclick="location.reload()">Recargar</button>
+        </div>
+    </div>
+</body>
+</html>
